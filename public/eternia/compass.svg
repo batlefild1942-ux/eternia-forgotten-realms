@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" fill="none">
+<defs>
+ <radialGradient id="sky"><stop stop-color="#05245e" stop-opacity=".75"/><stop offset=".77" stop-color="#022771" stop-opacity=".7"/><stop offset=".98" stop-color="#1484fa" stop-opacity=".18"/><stop offset="1" stop-color="#68d4ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="130" y1="140" x2="366" y2="353"><stop stop-color="#219fff"/><stop offset=".25" stop-color="#dffbff"/><stop offset=".48" stop-color="#5895ff"/><stop offset=".71" stop-color="#67e7ff"/><stop offset="1" stop-color="#aedcff"/></linearGradient>
+ <linearGradient id="facet" x2="1" y2="0"><stop stop-color="#3889fa"/><stop offset=".54" stop-color="#71e7ff"/><stop offset=".98" stop-color="#f4ffff"/></linearGradient>
+ <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9ceeff"/><stop offset=".49" stop-color="#0e96ff"/><stop offset="1" stop-color="#102982"/></linearGradient>
+ <g id="north">
+  <path d="M167 111 C246 98 253 86 270 7 C287 86 294 98 373 111 C300 126 284 132 270 208 C256 132 240 126 167 111Z" fill="#0865fa" stroke="#97ecff" stroke-width="1.8"/>
+  <path d="M270 7 L281 90 270 111 259 90Z" fill="url(#facet)"/>
+  <path d="M270 7 L281 90 270 111Z" fill="#0a52dc"/>
+  <path d="M270 111 L270 208 280 129 365 111 281 102Z" fill="url(#dark)"/>
+  <path d="M270 208 L259 130 270 111 270 188Z" fill="#6dcdff"/>
+  <path d="M167 111 L257 101 270 111 257 121Z" fill="#0eafff"/>
+  <path d="M167 111 H269 L255 119Z M270 111 L282 102 373 111Z" fill="#e9fcff"/>
+  <path d="M252 111 270 80 288 111 270 143Z" fill="#027fde" stroke="#b1f5ff" stroke-width="3"/>
+  <path d="M270 81 270 111 253 111Z M270 142 270 111 288 111Z" fill="url(#facet)"/>
+  <path d="M270 84 282 110 270 107Z M270 139 257 111 270 115Z" fill="#073689"/>
+  <path d="M270 38 L272 107 314 111 272 113 270 161 268 113 224 111 268 107Z" fill="white"/>
+  <path d="M264 71 247 94 231 98 M276 71 293 94 309 98" stroke="#76d8ff" stroke-width="1.6"/>
+ </g>
+ <g id="minor"><path d="M253 112 270 54 287 112 270 163Z" stroke="#7ce4ff" stroke-width="2" fill="#1358ae"/><path d="M270 61V149L258 111Z" fill="url(#facet)"/><path d="M270 88 275 108 296 111 275 114 270 132 265 114 244 111 265 108Z" fill="#dcffff"/></g>
+</defs>
+<circle cx="270" cy="270" r="198" fill="url(#sky)"/>
+<g stroke="url(#ring)">
+ <circle cx="270" cy="270" r="173" stroke-width="1" stroke-dasharray="4 8" opacity=".64"/>
+ <circle cx="270" cy="270" r="166" stroke-width="1.5"/>
+ <circle cx="270" cy="270" r="159" stroke="#0376ff" stroke-width="15" opacity=".65"/>
+ <circle cx="270" cy="270" r="159" stroke-width="5"/>
+ <circle cx="270" cy="270" r="156" stroke="#ecffff" stroke-width="1.8"/>
+ <circle cx="270" cy="270" r="149" stroke-width="1.5"/>
+ <circle cx="270" cy="270" r="141" stroke-width="8" stroke-dasharray="1.5 10.8"/>
+ <path d="M270 128 409 270 270 414 131 270Z M185 154 409 270 185 386Z M355 154 131 270 355 386Z" opacity=".46"/>
+</g>
+<use href="#minor" transform="rotate(45 270 270)"/><use href="#minor" transform="rotate(-45 270 270)"/>
+<use href="#minor" transform="rotate(135 270 270)"/><use href="#minor" transform="rotate(-135 270 270)"/>
+<use href="#north"/>
+<use href="#north" transform="translate(0 552) scale(1 -1)"/>
+</svg>
